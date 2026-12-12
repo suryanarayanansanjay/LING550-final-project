@@ -4,7 +4,7 @@
 
 Sanjay Suryanarayanan, University of Washington · LING 550 Introduction to Linguistic Phonetics Final Project · December 2026
 
-📄 **Paper:** [paper/SuryanarayananSanjay_FinalPaper.pdf](paper/SuryanarayananSanjay_Paper.pdf)
+📄 **Paper:** [paper/SuryanarayananSanjay_Paper.pdf](paper/SuryanarayananSanjay_Paper.pdf)
 
 This repository contains the recording, data, code and figures behind the paper. I recorded myself reading the 300 course sentences *I say ___ again* and compared my speech with General American English (GA) and with Standard Indian English (IndE). I am a first-language Tamil speaker who grew up in South India and went to English-medium schools. The pipeline goes from the WAV file to every table, figure and number in the paper, and a final check compares its output with the values reported in the paper.
 
