@@ -1,8 +1,8 @@
-# Monophthongs, Mergers, and Missing /r/
+# LING 550 (Introduction to Linguistic Phonetics) Final Project
 
-**An Acoustic Comparison of Tamil-influenced Indian English with General American English**
+**Monophthongs, Mergers, and Missing /r/: An Acoustic Comparison of Tamil-influenced Indian English with General American English**
 
-Sanjay Suryanarayanan, University of Washington · LING 550 Introduction to Linguistic Phonetics Final Project · December 2026
+Sanjay Suryanarayanan, Department of Linguistics, University of Washington, Seattle, WA, USA · December 2026
 
 [📄 **Paper**](paper/SuryanarayananSanjay_Paper.pdf)
 
