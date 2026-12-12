@@ -1,8 +1,8 @@
 # Monophthongs, mergers, and missing /r/
 
-**An acoustic comparison of Tamil-influenced Indian English with General American English**
+**An Acoustic Comparison of Tamil-influenced Indian English with General American English**
 
-Sanjay Suryanarayanan · LING 450/550 Introduction to Linguistic Phonetics, University of Washington · Final Project (Option 1), December 2026
+Sanjay Suryanarayanan, University of Washington · LING 550 Introduction to Linguistic Phonetics Final Project · December 2026
 
 📄 **Paper:** [paper/SuryanarayananSanjay_FinalPaper.pdf](paper/SuryanarayananSanjay_FinalPaper.pdf)
 
@@ -111,7 +111,7 @@ All settings are in `config.py`.
 
 ## Citation
 
-> Suryanarayanan, S. (2026). *Monophthongs, mergers, and missing /r/: An acoustic comparison of Tamil-influenced Indian English with General American English* [Final project, LING 450/550, University of Washington].
+> Suryanarayanan, S. (2026). *Monophthongs, mergers, and missing /r/: An Acoustic Comparison of Tamil-influenced Indian English with General American English* [Final project, LING 450/550, University of Washington].
 
 ## Licence
 
