@@ -1,4 +1,4 @@
-# Monophthongs, mergers, and missing /r/
+# Monophthongs, Mergers, and Missing /r/
 
 **An Acoustic Comparison of Tamil-influenced Indian English with General American English**
 
