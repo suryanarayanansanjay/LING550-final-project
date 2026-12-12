@@ -1,0 +1,11 @@
+# Analysis (every stage except 4). Tested with Python 3.13.
+praat-parselmouth==0.4.7
+TextGrid==1.6.1
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+pyreadr==0.5.9
+# Optional, only for the diagnostic stage 2:
+# pocketsphinx

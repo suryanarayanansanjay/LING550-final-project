@@ -1,0 +1,109 @@
+{
+ "baseline_F3_mean": 2162,
+ "baseline_F3_sd": 147,
+ "baseline_n": 179,
+ "GA_er_F3": 1708,
+ "GA_nonr_F3": 2585,
+ "midpoint_threshold_check": 1935,
+ "threshold": 1935,
+ "coda_n": 57,
+ "coda_rcol_n": 9,
+ "coda_rcol_pct": 15.8,
+ "coda_F3_mean": 2101,
+ "coda_rcol_pct_2000": 24.6,
+ "coda_rcol_n_2000": 14,
+ "coda_F3_sd": 163,
+ "coda_vs_base_t": -2.53,
+ "coda_vs_base_p": 0.013226485967100876,
+ "by_context": [
+  {
+   "context": "NURSE (stressed ɝ)",
+   "n": 20,
+   "F3_mean": 2177.2,
+   "F3_sd": 145.1,
+   "pct_rcol": 5.0
+  },
+  {
+   "context": "lettER (unstressed ɚ)",
+   "n": 18,
+   "F3_mean": 2057.6,
+   "F3_sd": 193.0,
+   "pct_rcol": 27.8
+  },
+  {
+   "context": "prevocalic r (control)",
+   "n": 65,
+   "F3_mean": 2031.7,
+   "F3_sd": 184.6,
+   "pct_rcol": 33.8
+  },
+  {
+   "context": "vowel + coda r",
+   "n": 19,
+   "F3_mean": 2061.8,
+   "F3_sd": 125.1,
+   "pct_rcol": 15.8
+  }
+ ],
+ "by_position": [
+  {
+   "position": "pre-consonantal",
+   "n": 26,
+   "F3_mean": 2161.6,
+   "pct_rcol": 0.0
+  },
+  {
+   "position": "word-final",
+   "n": 31,
+   "F3_mean": 2050.2,
+   "pct_rcol": 29.0
+  }
+ ],
+ "rcol_words": [
+  [
+   "butter",
+   "lettER (unstressed ɚ)",
+   1889
+  ],
+  [
+   "wonder",
+   "lettER (unstressed ɚ)",
+   1910
+  ],
+  [
+   "clear",
+   "vowel + coda r",
+   1934
+  ],
+  [
+   "flower",
+   "lettER (unstressed ɚ)",
+   1647
+  ],
+  [
+   "cure",
+   "vowel + coda r",
+   1809
+  ],
+  [
+   "occur",
+   "NURSE (stressed ɝ)",
+   1823
+  ],
+  [
+   "ignore",
+   "vowel + coda r",
+   1842
+  ],
+  [
+   "horror",
+   "lettER (unstressed ɚ)",
+   1765
+  ],
+  [
+   "water",
+   "lettER (unstressed ɚ)",
+   1886
+  ]
+ ]
+}

@@ -1,0 +1,301 @@
+list_no,word,me,GA,IndE,d_GA,d_IndE,n,closer,exact_IndE,exact_GA
+1,butter,b ə ʈ ə ɾ,b ɐ t ə ɹ,b ə ʈ ə ɾ,3,0,5,IndE,1,0
+2,verify,ʋ ɛ ɾ ɪ f aɪ,v ɛ ɹ ɪ f aɪ,ʋ ɛ ɾ ɪ f aɪ,2,0,6,IndE,1,0
+3,hire,h aɪ ə,h aɪ ɹ,h aɪ ə,1,0,3,IndE,1,0
+4,sort,s ɒ ʈ,s ɒ ɹ t,s ɒ ʈ,2,0,3,IndE,1,0
+5,marry,m a ɾ i,m ɛ ɹ i,m a ɾ i,2,0,4,IndE,1,0
+6,county,k aʊ n t i,k aʊ n t i,k aʊ n ʈ i,0,1,5,GA,0,1
+7,bath,b ɑ T,b ɑ θ,b ɑ T,1,0,3,IndE,1,0
+8,publication,p ə b l ɪ k e ʃ ə n,p ɐ b l ɪ k eɪ ʃ ə n,p ə b l ɪ k e ʃ ə n,2,0,10,IndE,1,0
+9,appoint,ə p ɔɪ n t,ə p ɔɪ n t,ə p ɔɪ n ʈ,0,1,5,GA,0,1
+10,employee,ɪ m p l ɔɪ i,ɪ m p l ɔɪ i,ɛ m p l ɔɪ i,0,1,6,GA,0,1
+11,breathing,b ɹ i D ɪ ŋ,b ɹ i ð ɪ ŋ,b ɹ i D ɪ ŋ,1,0,6,IndE,1,0
+12,whale,ʋ e l,w eɪ ɫ,ʋ e l,3,0,3,IndE,1,0
+13,human,k ʉ m ə n,k ʉ m ə n,k ʉ m ə n,0,0,5,tie,1,1
+14,prescription,p ɹ ɪ s k ɹ ɪ p ʃ ə n,p ɹ ɪ s k ɹ ɪ p ʃ ə n,p ɹ ɪ s k ɹ ɪ p ʃ ə n,0,0,11,tie,1,1
+15,campus,k a m p ə s,k æ m p ə s,k a m p ə s,1,0,6,IndE,1,0
+16,explode,ɪ k s p l o ɖ,ɪ k s p l oʊ d,ɪ k s p l o ɖ,2,0,7,IndE,1,0
+17,skull,s k ə l,s k ɐ ɫ,s k ə l,2,0,4,IndE,1,0
+18,detail,ɖ i ʈ e l,d i t eɪ ɫ,ɖ i ʈ e l,4,0,5,IndE,1,0
+19,flood,f l ɐ d,f l ɐ d,f l ə ɖ,0,2,4,GA,0,1
+20,circuit,s ɜ k ɪ ʈ,s ɜ ɹ k ɪ t,s ɜ k ɪ ʈ,2,0,5,IndE,1,0
+21,limit,l ɪ m ɪ ʈ,l ɪ m ɪ t,l ɪ m ɪ ʈ,1,0,5,IndE,1,0
+22,housing,h aʊ z ɪ ŋ,h aʊ z ɪ ŋ,h aʊ z ɪ ŋ,0,0,5,tie,1,1
+23,mistake,m ɪ s ʈ e k,m ɪ s t eɪ k,m ɪ s ʈ e k,2,0,6,IndE,1,0
+24,agriculture,a g ɾ ɪ k ə l tʃ ə,æ g ɹ ɪ k ɐ ɫ tʃ ə ɹ,a g ɾ ɪ k ə l tʃ ə,5,0,9,IndE,1,0
+25,excitement,ɪ k s aɪ t m ɛ n t,ɪ k s aɪ t m ɛ n t,ɪ k s aɪ ʈ m ɛ n ʈ,0,2,9,GA,0,1
+26,wheel,ʋ i l,w i ɫ,ʋ i l,2,0,3,IndE,1,0
+27,borrow,b ɒ ɹ o,b ɑ ɹ oʊ,b ɒ ɹ o,2,0,4,IndE,1,0
+28,prayer,p ɹ e ə,p ɹ eɪ ɹ,p ɹ e ə,2,0,4,IndE,1,0
+29,wonder,w ɐ n d ə ɹ,w ɐ n d ə ɹ,ʋ ə n ɖ ə,0,4,6,GA,0,1
+30,acquire,ə k aɪ,ə k aɪ ɹ,ə k ʋ aɪ ə,1,2,3,GA,0,0
+31,diversity,ɖ aɪ ʋ ɜ s ɪ ʈ i,d aɪ v ɜ ɹ s ɪ t i,ɖ aɪ ʋ ɜ s ɪ ʈ i,4,0,8,IndE,1,0
+32,prosecutor,p ɹ ɑ s ə k ʉ t ə,p ɹ ɑ s ə k ʉ t ə ɹ,p ɹ ɒ s ɪ k ʉ ʈ ə,1,3,9,GA,0,0
+33,orange,ɒ ɹ ɪ n dʒ,ɒ ɹ ɪ n dʒ,ɒ ɹ ɪ n dʒ,0,0,5,tie,1,1
+34,cloth,k l ɒ T,k l ɒ θ,k l ɒ T,1,0,4,IndE,1,0
+35,blade,b l e d,b l eɪ d,b l e ɖ,1,1,4,tie,0,0
+36,couch,k aʊ tʃ,k aʊ tʃ,k aʊ tʃ,0,0,3,tie,1,1
+37,portray,p ɒ t ɹ e,p ɒ ɹ t ɹ eɪ,p ɒ ʈ ɹ e,2,1,5,IndE,0,0
+38,footage,f ʊ ʈ ɪ dʒ,f ʊ t ɪ dʒ,f ʊ ʈ ɪ dʒ,1,0,5,IndE,1,0
+39,pen,p ɛ n,p ɛ n,p ɛ n,0,0,3,tie,1,1
+40,genius,dʒ i ɲ i ə s,dʒ i ɲ i ə s,dʒ i ɲ ɪ ə s,0,1,6,GA,0,1
+41,forest,f ɒ ɹ ɪ s ʈ,f ɒ ɹ ɪ s t,f ɒ ɹ ɪ s ʈ,1,0,6,IndE,1,0
+42,identity,aɪ d ɛ n t ɪ t i,aɪ d ɛ n t ɪ t i,aɪ ɖ ɛ n ʈ ɪ ʈ i,0,3,8,GA,0,1
+43,duty,ɖ ʉ ʈ i,d ʉ t i,ɖ ʉ ʈ i,2,0,4,IndE,1,0
+44,inquiry,ɪ ŋ k aɪ ə ɾ i,ɪ ŋ k aɪ ɹ i,ɪ ŋ k aɪ ə ɾ i,2,0,7,IndE,1,0
+45,flaw,f l ɒ,f l ɒ,f l ɒ,0,0,3,tie,1,1
+46,top,t ɑ p,t ɑ p,ʈ ɒ p,0,2,3,GA,0,1
+47,bull,b ʊ l,b ʊ ɫ,b ʊ l,1,0,3,IndE,1,0
+48,fighter,f aɪ ʈ ə ɾ,f aɪ t ə ɹ,f aɪ ʈ ə ɾ,2,0,5,IndE,1,0
+49,clear,k l ɪ ə,k l ɪ ɹ,k l ɪ ə,1,0,4,IndE,1,0
+50,twin,ʈ ɪ n,t ɪ n,ʈ ɪ n,1,0,3,IndE,1,0
+51,length,l ɛ n T,l ɛ n θ,l ɛ n T,1,0,4,IndE,1,0
+52,depth,ɖ ɛ p T,d ɛ p θ,ɖ ɛ p T,2,0,4,IndE,1,0
+53,pillow,p ɪ l oʊ,p ɪ l oʊ,p ɪ l o,0,1,4,GA,0,1
+54,bear,b ɛ,b ɛ ɹ,b ɛ,1,0,2,IndE,1,0
+55,meeting,m i t ɪ ŋ,m i t ɪ ŋ,m i ʈ ɪ ŋ,0,1,5,GA,0,1
+56,gulf,g ə l f,g ɐ ɫ f,g ə l f,2,0,4,IndE,1,0
+57,sphere,s f ɪ ə,s f ɪ ɹ,s f ɪ ə,1,0,4,IndE,1,0
+58,flower,f l aʊ ə ɾ,f l aʊ ə ɹ,f l aʊ ə ɾ,1,0,5,IndE,1,0
+59,book,b ʊ k,b ʊ k,b ʊ k,0,0,3,tie,1,1
+60,enter,ɛ n ʈ ə ɾ,ɛ n t ə ɹ,ɛ n ʈ ə ɾ,2,0,5,IndE,1,0
+61,globe,g l o b,g l oʊ b,g l o b,1,0,4,IndE,1,0
+62,route,ɾ aʊ ʈ,ɹ aʊ t,ɾ aʊ ʈ,2,0,3,IndE,1,0
+63,expression,ɪ k s p ɾ ɛ ʃ ə n,ɪ k s p ɹ ɛ ʃ ə n,ɪ k s p ɾ ɛ ʃ ə n,1,0,9,IndE,1,0
+64,knife,n aɪ f,n aɪ f,n aɪ f,0,0,3,tie,1,1
+65,police,p ə l i s,p ə l i s,p ə l i s,0,0,5,tie,1,1
+66,exchange,ɛ k s tʃ e n dʒ,ɛ k s tʃ eɪ n dʒ,ɛ k s tʃ e n dʒ,1,0,7,IndE,1,0
+67,radio,ɾ e ɖ i o,ɹ eɪ d i oʊ,ɾ e ɖ i o,4,0,5,IndE,1,0
+68,white,w aɪ t,w aɪ t,ʋ aɪ ʈ,0,2,3,GA,0,1
+69,arrow,ɛ ɹ oʊ,ɛ ɹ oʊ,a ɹ o,0,2,3,GA,0,1
+70,boil,b ɔɪ l,b ɔɪ ɫ,b ɔɪ l,1,0,3,IndE,1,0
+71,imply,ɪ m p l aɪ,ɪ m p l aɪ,ɪ m p l aɪ,0,0,5,tie,1,1
+72,root,ɾ ʉ ʈ,ɹ ʉ t,ɾ ʉ ʈ,2,0,3,IndE,1,0
+73,exploit,ɪ k s p l ɔɪ ʈ,ɛ k s p l ɔɪ t,ɪ k s p l ɔɪ ʈ,2,0,7,IndE,1,0
+74,will,ʋ ɪ l,w ɪ ɫ,ʋ ɪ l,2,0,3,IndE,1,0
+75,integrity,ɪ n t ɛ g ɹ ɪ t i,ɪ n t ɛ g ɹ ɪ t i,ɪ n ʈ ɛ g ɹ ɪ ʈ i,0,2,9,GA,0,1
+76,joy,dʒ ɔɪ,dʒ ɔɪ,dʒ ɔɪ,0,0,2,tie,1,1
+77,contrast,k ɒ n ʈ ɹ ə s ʈ,k ɑ n t ɹ æ s t,k ɒ n ʈ ɹ ə s ʈ,4,0,8,IndE,1,0
+78,push,p ʊ ʃ,p ʊ ʃ,p ʊ ʃ,0,0,3,tie,1,1
+79,onion,ɐ ɲ ə n,ɐ ɲ ə n,ə ɲ ə n,0,1,4,GA,0,1
+80,cousin,k ɐ z ə n,k ɐ z ə n,k ə z ə n,0,1,5,GA,0,1
+81,smile,s m aɪ ə l,s m aɪ ɫ,s m aɪ ə l,2,0,5,IndE,1,0
+82,swallow,s ʋ ɒ l o,s w ɑ l oʊ,s ʋ ɒ l o,3,0,5,IndE,1,0
+83,virtue,ʋ ɜ ʈ ʉ,v ɜ ɹ tʃ ʉ,ʋ ɜ ʈ ʉ,3,0,4,IndE,1,0
+84,snake,s ɲ e k,s ɲ eɪ k,s ɲ e k,1,0,4,IndE,1,0
+85,cure,k ɒ,k ʊ ɹ,k ɒ,2,0,2,IndE,1,0
+86,pull,p ʊ ɫ,p ʊ ɫ,p ʊ l,0,1,3,GA,0,1
+87,know,n o,n oʊ,n o,1,0,2,IndE,1,0
+88,production,p ɹ ə ɖ ə k ʃ ə n,p ɹ ə d ɐ k ʃ ə n,p ɹ ə ɖ ə k ʃ ə n,2,0,9,IndE,1,0
+89,response,ɾ ɪ s p ɒ n s,ɹ ɪ s p ɑ n s,ɾ ɪ s p ɒ n s,2,0,7,IndE,1,0
+90,clothes,k l o D z,k l oʊ D z,k l o D z,1,0,5,IndE,1,0
+91,identification,aɪ ɖ ɛ n ʈ ɪ f ɪ k e ʃ ə n,aɪ d ɛ n t ɪ f ɪ k eɪ ʃ ə n,aɪ ɖ ɛ n ʈ ɪ f ɪ k e ʃ ə n,3,0,13,IndE,1,0
+92,escape,ɪ s k e p,ɪ s k eɪ p,ɪ s k e p,1,0,5,IndE,1,0
+93,vehicle,ʋ i ɪ k ə l,v i ɪ k ə ɫ,ʋ i ɪ k ə l,2,0,6,IndE,1,0
+94,hook,h ʊ k,h ʊ k,h ʊ k,0,0,3,tie,1,1
+95,gospel,g ɒ s p ə l,g ɑ s p ə ɫ,g ɒ s p ə l,2,0,6,IndE,1,0
+96,interval,ɪ n ʈ ə ʋ ə l,ɪ n t ə ɹ v ə ɫ,ɪ n ʈ ə ʋ ə l,4,0,7,IndE,1,0
+97,laugh,l ɑ f,l æ f,l ɑ f,1,0,3,IndE,1,0
+98,vitamin,v aɪ t ə m ɪ n,v aɪ t ə m ɪ n,ʋ ɪ ʈ ə m ɪ n,0,3,7,GA,0,1
+99,thought,T ɒ ʈ,T ɒ t,T ɒ ʈ,1,0,3,IndE,1,0
+100,salt,s ɒ l ʈ,s ɒ ɫ t,s ɒ l ʈ,2,0,4,IndE,1,0
+101,noise,n ɔɪ z,n ɔɪ z,n ɔɪ z,0,0,3,tie,1,1
+102,slice,s l aɪ s,s l aɪ s,s l aɪ s,0,0,4,tie,1,1
+103,peel,p i l,p i ɫ,p i l,1,0,3,IndE,1,0
+104,dark,ɖ ɑ k,d ɑ ɹ k,ɖ ɑ k,2,0,3,IndE,1,0
+105,wheat,ʋ i ʈ,w i t,ʋ i ʈ,2,0,3,IndE,1,0
+106,south,s aʊ T,s aʊ T,s aʊ T,0,0,3,tie,1,1
+107,glory,g l ɒ ɹ i,g l ɒ ɹ i,g l ɒ ɾ i,0,1,5,GA,0,1
+108,should,ʃ ʊ ɖ,ʃ ʊ d,ʃ ʊ ɖ,1,0,3,IndE,1,0
+109,economics,ɛ k ə n ɑ m ɪ k s,ɛ k ə n ɑ m ɪ k s,ɛ k ə n ɒ m ɪ k s,0,1,9,GA,0,1
+110,hurricane,h ɐ ɹ ɪ k eɪ n,h ɐ ɹ ɪ k eɪ n,h ə ɹ ɪ k ə n,0,2,7,GA,0,1
+111,media,m i d i ə,m i d i ə,m i ɖ ɪ ə,0,2,5,GA,0,1
+112,tell,ʈ ɛ l,t ɛ ɫ,ʈ ɛ l,2,0,3,IndE,1,0
+113,pulse,p ɐ ɫ s,p ɐ ɫ s,p ə l s,0,2,4,GA,0,1
+114,pal,p æ ɫ,p æ ɫ,p a l,0,2,3,GA,0,1
+115,chuckle,tʃ ɐ k ə ɫ,tʃ ɐ k ə ɫ,tʃ ə k ə l,0,2,5,GA,0,1
+116,squeeze,s k i z,s k i z,s k i z,0,0,4,tie,1,1
+117,clerk,k l ɑ k,k l ɜ ɹ k,k l ɑ k,2,0,4,IndE,1,0
+118,garage,g ə ɹ ɑ dʒ,g ə ɹ ɑ dʒ,g a ɹ ɑ dʒ,0,1,5,GA,0,1
+119,lawyer,l ɔɪ ə ɾ,l ɔɪ ɹ,l ɔɪ ə ɾ,2,0,4,IndE,1,0
+120,golf,g ɒ l f,g ɒ ɫ f,g ɒ l f,1,0,4,IndE,1,0
+121,focus,f o k ə s,f oʊ k ə s,f o k ə s,1,0,5,IndE,1,0
+122,occur,ə k ɜ,ə k ɜ ɹ,ə k ɜ,1,0,3,IndE,1,0
+123,stop,s ʈ ɒ p,s t ɑ p,s ʈ ɒ p,2,0,4,IndE,1,0
+124,sauce,s ɒ s,s ɒ s,s ɒ s,0,0,3,tie,1,1
+125,music,m ʉ z ɪ k,m ʉ z ɪ k,m ʉ z ɪ k,0,0,5,tie,1,1
+126,oxygen,ɒ k s ɪ dʒ ə n,ɑ k s ɪ dʒ ə n,ɒ k s ɪ dʒ ə n,1,0,7,IndE,1,0
+127,meal,m i l,m i ɫ,m i l,1,0,3,IndE,1,0
+128,trainer,ʈ ɹ e n ə,t ɹ eɪ n ə ɹ,ʈ ɹ e n ə,3,0,5,IndE,1,0
+129,palm,p ɑ m,p ɑ m,p ɑ m,0,0,3,tie,1,1
+130,question,k ɛ ʃ tʃ ə n,k ɛ ʃ tʃ ə n,k ɛ ʃ tʃ ə n,0,0,6,tie,1,1
+131,withdraw,ʋ ɪ D dʒ ɹ ɒ,w ɪ ð d ɹ ɒ,ʋ ɪ D dʒ ɹ ɒ,3,0,6,IndE,1,0
+132,claim,k l e m,k l eɪ m,k l e m,1,0,4,IndE,1,0
+133,herb,h ɜ b,h ɜ ɹ b,h ɜ b,1,0,3,IndE,1,0
+134,card,k ɑ ɖ,k ɑ ɹ d,k ɑ ɖ,2,0,3,IndE,1,0
+135,insurance,ɪ n ʃ ɒ ɾ ə n s,ɪ n ʃ ʊ ɹ ə n s,ɪ n ʃ ɒ ɾ ə n s,2,0,8,IndE,1,0
+136,tank,ʈ a ŋ k,t æ ŋ k,ʈ a ŋ k,2,0,4,IndE,1,0
+137,operator,ɒ p ə ɹ e ʈ ə,ɑ p ə ɹ eɪ t ə ɹ,ɒ p ə ɹ e ʈ ə,4,0,7,IndE,1,0
+138,dragon,d ɹ æ g ə n,d ɹ æ g ə n,ɖ ɹ a g ə n,0,2,6,GA,0,1
+139,anchor,æ ŋ k ə,æ ŋ k ə ɹ,a ŋ k ə,1,1,4,tie,0,0
+140,enthusiasm,ɪ n T j ʉ z ɪ a z ə m,ɪ n θ j ʉ z ɪ æ z ə m,ɪ n T j ʉ z ɪ a z ə m,2,0,11,IndE,1,0
+141,instruct,ɪ n s t ɹ ɐ k t,ɪ n s t ɹ ɐ k t,ɪ n s ʈ ɹ ə k ʈ,0,3,8,GA,0,1
+142,goodness,g ʊ ɖ n ə s,g ʊ d n ə s,g ʊ ɖ n ə s,1,0,6,IndE,1,0
+143,attempt,ə ʈ ɛ m ʈ,ə t ɛ m p t,ə ʈ ɛ m ʈ,3,0,5,IndE,1,0
+144,stir,s ʈ ɜ,s t ɜ ɹ,s ʈ ɜ,2,0,3,IndE,1,0
+145,roof,ɹ ʉ f,ɹ ʉ f,ɹ ʉ f,0,0,3,tie,1,1
+146,nominee,n ɑ m ɪ ɲ i,n ɑ m ɪ ɲ i,n ɒ m ɪ ɲ i,0,1,6,GA,0,1
+147,poll,p oʊ l,p oʊ ɫ,p ɒ l,1,1,3,tie,0,0
+148,club,k l ɐ b,k l ɐ b,k l ə b,0,1,4,GA,0,1
+149,spouse,s p aʊ s,s p aʊ s,s p aʊ s,0,0,4,tie,1,1
+150,deploy,ɖ ɪ p l ɔɪ,d ɪ p l ɔɪ,ɖ ɪ p l ɔɪ,1,0,5,IndE,1,0
+151,being,b i ɪ ŋ,b i ɪ ŋ,b i ɪ ŋ,0,0,4,tie,1,1
+152,anniversary,a ɲ ɪ ʋ ɜ s ə ɾ i,æ ɲ ɪ v ɜ ɹ s ə ɹ i,a ɲ ɪ ʋ ɜ s ə ɾ i,4,0,9,IndE,1,0
+153,vision,ʋ ɪ ʒ ə n,v ɪ ʒ ə n,ʋ ɪ ʒ ə n,1,0,5,IndE,1,0
+154,news,ɲ ʉ z,ɲ ʉ z,ɲ ʉ z,0,0,3,tie,1,1
+155,jump,dʒ ɐ m p,dʒ ɐ m p,dʒ ə m p,0,1,4,GA,0,1
+156,fishing,f ɪ ʃ ɪ ŋ,f ɪ ʃ ɪ ŋ,f ɪ ʃ ɪ ŋ,0,0,5,tie,1,1
+157,sail,s e l,s eɪ ɫ,s e l,2,0,3,IndE,1,0
+158,bush,b ʊ ʃ,b ʊ ʃ,b ʊ ʃ,0,0,3,tie,1,1
+159,occupy,ɑ k ə p aɪ,ɑ k ə p aɪ,ɒ k ə p aɪ,0,1,5,GA,0,1
+160,throat,T ɾ o ʈ,θ ɹ oʊ t,T ɾ o ʈ,4,0,4,IndE,1,0
+161,food,f ʉ d,f ʉ d,f ʉ ɖ,0,1,3,GA,0,1
+162,enjoy,ɪ n dʒ ɔɪ,ɪ n dʒ ɔɪ,ɪ n dʒ ɔɪ,0,0,4,tie,1,1
+163,variation,ʋ ɛ ɾ ɪ e ʃ ə n,v ɛ ɹ i eɪ ʃ ə n,ʋ ɛ ɾ ɪ e ʃ ə n,4,0,8,IndE,1,0
+164,ask,ɑ s k,æ s k,ɑ s k,1,0,3,IndE,1,0
+165,bankruptcy,b a ŋ k ɹ ə p s i,b æ ŋ k ɹ ɐ p s i,b a ŋ k ɹ ə p s i,2,0,9,IndE,1,0
+166,pin,p ɪ n,p ɪ n,p ɪ n,0,0,3,tie,1,1
+167,brother,b ɹ ə D ə ɾ,b ɹ ɐ ð ə ɹ,b ɹ ə D ə ɾ,3,0,6,IndE,1,0
+168,advertisement,æ d v ə t aɪ z m ɛ n t,æ d v ə ɹ t aɪ z m ɛ n t,a ɖ ʋ ə ʈ aɪ z m ɛ n ʈ,1,5,11,GA,0,0
+169,tomato,ʈ ə m e ʈ o,t ə m eɪ t oʊ,ʈ ə m e ʈ o,4,0,6,IndE,1,0
+170,adult,a ɖ ə l ʈ,æ d ə ɫ t,a ɖ ə l ʈ,4,0,5,IndE,1,0
+171,coin,k ɔɪ n,k ɔɪ n,k ɔɪ n,0,0,3,tie,1,1
+172,aunt,ɑ n ʈ,ɑ n t,ɑ n ʈ,1,0,3,IndE,1,0
+173,emerge,i m ɜ dʒ,i m ɜ ɹ dʒ,i m ɜ dʒ,1,0,4,IndE,1,0
+174,shout,ʃ aʊ ʈ,ʃ aʊ t,ʃ aʊ ʈ,1,0,3,IndE,1,0
+175,oil,ɔɪ l,ɔɪ ɫ,ɔɪ l,1,0,2,IndE,1,0
+176,barrel,b ɛ ɹ ə ɫ,b ɛ ɹ ə ɫ,b a ə l,0,3,5,GA,0,1
+177,exit,ɛ g z ɪ ʈ,ɛ g z ə t,ɛ g z ɪ ʈ,2,0,5,IndE,1,0
+178,thumb,T ə m,θ ɐ m,T ə m,2,0,3,IndE,1,0
+179,piano,p i ɑ n o,p i æ n oʊ,p i ɑ n o,2,0,5,IndE,1,0
+180,fluid,f l ʉ ɪ d,f l ʉ ɪ d,f l ʉ ɪ ɖ,0,1,5,GA,0,1
+181,disappear,ɖ ɪ s ə p ɪ ə,d ɪ s ə p ɪ ɹ,ɖ ɪ s ə p ɪ ə,2,0,7,IndE,1,0
+182,beg,b ɛ g,b ɛ g,b ɛ g,0,0,3,tie,1,1
+183,grocery,g ɹ o ʃ ə ɹ i,g ɹ oʊ ʃ ə ɹ i,g ɹ o s ə ɹ i,1,1,7,tie,0,0
+184,observe,ə b z ɜ ʋ,ə b z ɜ ɹ v,ə b z ɜ ʋ,2,0,5,IndE,1,0
+185,sodium,s o d i ə m,s oʊ d i ə m,s o ɖ ɪ ə m,1,2,6,GA,0,0
+186,tattoo,ʈ a ʈ ʉ,t æ t ʉ,ʈ a ʈ ʉ,3,0,4,IndE,1,0
+187,universe,j ʉ ɲ ɪ ʋ ɜ s,j ʉ ɲ ɪ v ɜ ɹ s,j ʉ ɲ ɪ ʋ ɜ s,2,0,7,IndE,1,0
+188,thousand,T aʊ z ə n,T aʊ z ə n,T aʊ z ə n,0,0,5,tie,1,1
+189,bowl,b o l,b oʊ ɫ,b o l,2,0,3,IndE,1,0
+190,income,ɪ ŋ k ɐ m,ɪ ŋ k ɐ m,ɪ ŋ k ə m,0,1,5,GA,0,1
+191,put,p ə ʈ,p ʊ t,p ə ʈ,2,0,3,IndE,1,0
+192,equipment,ɪ k ɪ p m ɛ n t,ɪ k ɪ p m ɛ n t,ɪ k ɪ p m ɛ n ʈ,0,1,8,GA,0,1
+193,queen,k i n,k i n,k i n,0,0,3,tie,1,1
+194,destroy,d ɪ s tʃ ɹ ɔɪ,d ɪ s tʃ ɹ ɔɪ,ɖ ɪ s ʈ ɹ ɔɪ,0,2,6,GA,0,1
+195,illusion,ɪ l ʉ ʒ ə n,ɪ l ʉ ʒ ə n,ɪ l ʉ ʒ ə n,0,0,6,tie,1,1
+196,ocean,o ʃ ə n,oʊ ʃ ə n,o ʃ ə n,1,0,4,IndE,1,0
+197,reject,ɹ i dʒ ɛ k ʈ,ɹ ɪ dʒ ɛ k t,ɹ i dʒ ɛ k ʈ,2,0,6,IndE,1,0
+198,tube,t ʉ b,t ʉ b,ʈ ʉ b,0,1,3,GA,0,1
+199,scout,s k aʊ t,s k aʊ t,s k aʊ ʈ,0,1,4,GA,0,1
+200,drum,d ɹ ɐ m,d ɹ ɐ m,ɖ ɹ ə m,0,2,4,GA,0,1
+201,feel,f i l,f i ɫ,f i l,1,0,3,IndE,1,0
+202,component,k ɐ m p o n ə n t,k ɐ m p oʊ n ə n t,k ə m p o n ə n ʈ,1,2,9,GA,0,0
+203,apple,a p ə l,æ p ə ɫ,a p ə l,2,0,4,IndE,1,0
+204,ignore,ɪ g n ɒ ɹ,ɪ g n ɒ ɹ,ɪ g n ɒ,0,1,5,GA,0,1
+205,thrive,θ ɹ aɪ v,θ ɹ aɪ v,T ɹ aɪ ʋ,0,2,4,GA,0,1
+206,grab,g ɹ æ b,g ɹ æ b,g ɹ a b,0,1,4,GA,0,1
+207,fool,f ʉ l,f ʉ ɫ,f ʉ l,1,0,3,IndE,1,0
+208,cloud,k l aʊ d,k l aʊ d,k l aʊ ɖ,0,1,4,GA,0,1
+209,lightning,l aɪ t ɲ ɪ ŋ,l aɪ t ɲ ɪ ŋ,l aɪ ʈ ɲ ɪ ŋ,0,1,6,GA,0,1
+210,aisle,aɪ l,aɪ ɫ,aɪ l,1,0,2,IndE,1,0
+211,milk,m ɪ l k,m ɪ ɫ k,m ɪ l k,1,0,4,IndE,1,0
+212,tag,t æ g,t æ g,ʈ a g,0,2,3,GA,0,1
+213,porch,p ɒ tʃ,p ɒ ɹ tʃ,p ɒ tʃ,1,0,3,IndE,1,0
+214,join,dʒ ɔɪ n,dʒ ɔɪ n,dʒ ɔɪ n,0,0,3,tie,1,1
+215,value,v æ l ʉ,v æ l ʉ,ʋ a l ʉ,0,2,4,GA,0,1
+216,plot,p l ɑ t,p l ɑ t,p l ɒ ʈ,0,2,4,GA,0,1
+217,youth,j ʉ T,j ʉ T,j ʉ T,0,0,3,tie,1,1
+218,input,ɪ n p ʊ ʈ,ɪ m p ʊ t,ɪ n p ʊ ʈ,2,0,5,IndE,1,0
+219,engagement,ɪ ɲ g e dʒ m ɛ n t,ɪ ɲ g eɪ dʒ m ɛ n t,ɪ ŋ e dʒ m ɛ n,1,3,9,GA,0,0
+220,board,b ɒ ɖ,b ɒ ɹ d,b ɒ ɖ,2,0,3,IndE,1,0
+221,closet,k l ɑ z ɪ t,k l ɑ z ɪ t,k l ɒ z ɪ ʈ,0,2,6,GA,0,1
+222,solve,s ɒ l ʋ,s ɑ ɫ v,s ɒ l ʋ,3,0,4,IndE,1,0
+223,sugar,ʃ ʊ g ə,ʃ ʊ g ə ɹ,ʃ ʊ g ə,1,0,4,IndE,1,0
+224,horizon,h ə ɾ aɪ z ə n,h ə ɹ aɪ z ə n,h ə ɾ aɪ z ə n,1,0,7,IndE,1,0
+225,hour,aʊ ə,aʊ ɹ,aʊ ə,1,0,2,IndE,1,0
+226,dawn,ɖ ɒ n,d ɒ n,ɖ ɒ n,1,0,3,IndE,1,0
+227,derive,ɖ ə ɾ aɪ ʋ,d ə ɹ aɪ v,ɖ ə ɾ aɪ ʋ,3,0,5,IndE,1,0
+228,photograph,f oʊ t ə g ɹ æ f,f oʊ t ə g ɹ æ f,f o ʈ ə g ɹ ɑ f,0,3,8,GA,0,1
+229,voice,ʋ ɔɪ s,v ɔɪ s,ʋ ɔɪ s,1,0,3,IndE,1,0
+230,whip,w ɪ p,w ɪ p,ʋ ɪ p,0,1,3,GA,0,1
+231,slope,s l o p,s l oʊ p,s l o p,1,0,4,IndE,1,0
+232,pool,p ʉ l,p ʉ ɫ,p ʉ l,1,0,3,IndE,1,0
+233,earthquake,ɜ T k ʋ e k,ɜ ɹ θ k eɪ k,ɜ T k ʋ e k,4,0,6,IndE,1,0
+234,smoke,s m oʊ k,s m oʊ k,s m o k,0,1,4,GA,0,1
+235,woman,ʋ ʊ m ə n,w ʊ m ə n,ʋ ʊ m ə n,1,0,5,IndE,1,0
+236,salmon,s a m ə n,s æ m ə n,s a m ə n,1,0,5,IndE,1,0
+237,boundary,b aʊ n ɖ ɾ i,b aʊ n d ə ɹ i,b aʊ n ɖ ɾ i,3,0,6,IndE,1,0
+238,unemployment,ɐ ɲ ɪ m p l ɔɪ m ə n t,ɐ ɲ ɪ m p l ɔɪ m ə n t,ə ɲ ɪ m p l ɔɪ m ɛ n ʈ,0,3,11,GA,0,1
+239,worry,ʋ o ɹ i,w ɒ ɹ i,ʋ o ɹ i,2,0,4,IndE,1,0
+240,hearing,k ɪ ɹ ɪ ŋ,k ɪ ɹ ɪ ŋ,k ɪ ɹ ɪ ŋ,0,0,5,tie,1,1
+241,toilet,t ɔɪ l ɪ t,t ɔɪ l ɪ t,ʈ ɔɪ l ɪ ʈ,0,2,5,GA,0,1
+242,utilize,j ʉ ʈ ɪ l aɪ z,j ʉ t ɪ l aɪ z,j ʉ ʈ ɪ l aɪ z,1,0,7,IndE,1,0
+243,world,ʋ ɜ l ɖ,w ɜ ɹ ɫ d,ʋ ɜ l ɖ,4,0,4,IndE,1,0
+244,growth,g ɹ o T,g ɹ oʊ θ,g ɹ o T,2,0,4,IndE,1,0
+245,strengthen,s ʈ ɹ ɛ n T ə n,s t ɹ ɛ n θ ə n,s ʈ ɹ ɛ n T ə n,2,0,8,IndE,1,0
+246,dust,d ɐ s t,d ɐ s t,ɖ ə s ʈ,0,3,4,GA,0,1
+247,fill,f ɪ l,f ɪ ɫ,f ɪ l,1,0,3,IndE,1,0
+248,house,h aʊ z,h aʊ z,h aʊ z,0,0,3,tie,1,1
+249,answer,ɑ n s ə ɾ,æ n s ɜ ɹ,ɑ n s ə ɾ,3,0,5,IndE,1,0
+250,cord,k ɒ ɖ,k ɒ ɹ d,k ɒ ɖ,2,0,3,IndE,1,0
+251,wolf,ʋ ʊ l f,w ʊ ɫ f,ʋ ʊ l f,2,0,4,IndE,1,0
+252,courtesy,k ɜ t ə s i,k ɜ ɹ t ə s i,k ɜ ʈ ə s i,1,1,6,tie,0,0
+253,point,p ɔɪ n t,p ɔɪ n t,p ɔɪ n ʈ,0,1,4,GA,0,1
+254,cooking,k ʊ k ɪ ŋ,k ʊ k ɪ ŋ,k ʊ k ɪ ŋ,0,0,5,tie,1,1
+255,section,s ɛ k ʃ ə n,s ɛ k ʃ ə n,s ɛ k ʃ ə n,0,0,6,tie,1,1
+256,thief,T i f,T i f,T i f,0,0,3,tie,1,1
+257,lyrics,l ɪ ɹ ɪ k s,l ɪ ɹ ɪ k s,l ɪ ɹ ɪ k s,0,0,6,tie,1,1
+258,monkey,m ɐ ɲ k i,m ɐ ɲ k i,m ə ɲ k i,0,1,5,GA,0,1
+259,clue,k l ʉ,k l ʉ,k l ʉ,0,0,3,tie,1,1
+260,genre,dʒ ɒ n ɾ ə,dʒ ɑ n ɹ ə,dʒ ɒ n ɾ ə,2,0,5,IndE,1,0
+261,ghost,g o s t,g oʊ s t,g o s ʈ,1,1,4,tie,0,0
+262,doubt,ɖ aʊ ʈ,d aʊ t,ɖ aʊ ʈ,2,0,3,IndE,1,0
+263,toy,t ɔɪ,t ɔɪ,ʈ ɔɪ,0,1,2,GA,0,1
+264,square,s k ɛ,s k ɛ ɹ,s k ɛ,1,0,3,IndE,1,0
+265,salad,s æ l ə d,s æ l ə d,s a l ə ɖ,0,2,5,GA,0,1
+266,mouth,m aʊ ð,m aʊ ð,m aʊ D,0,1,3,GA,0,1
+267,powder,p aʊ ɖ ə,p aʊ d ə ɹ,p aʊ ɖ ə,2,0,4,IndE,1,0
+268,equation,ɪ k eɪ ʃ ə n,ɪ k eɪ ʃ ə n,ɪ k e ʃ ə n,0,1,6,GA,0,1
+269,mouse,m aʊ z,m aʊ z,m aʊ z,0,0,3,tie,1,1
+270,sell,s ɛ l,s ɛ ɫ,s ɛ l,1,0,3,IndE,1,0
+271,dough,ɖ o,d oʊ,ɖ o,2,0,2,IndE,1,0
+272,security,s ɪ k a ɹ ə ʈ i,s ə k ʊ ɹ ɪ t i,s ɪ k a ɹ ə ʈ i,4,0,8,IndE,1,0
+273,curtain,k ɜ ʈ ə n,k ɜ ɹ t ə n,k ɜ ʈ ə n,2,0,5,IndE,1,0
+274,wood,w ʊ d,w ʊ d,ʋ ʊ ɖ,0,2,3,GA,0,1
+275,rose,ɾ o z,ɹ oʊ z,ɾ o z,2,0,3,IndE,1,0
+276,shine,ʃ aɪ n,ʃ aɪ n,ʃ aɪ n,0,0,3,tie,1,1
+277,avoid,ə v ɔɪ d,ə v ɔɪ d,ə ʋ ɔɪ ɖ,0,2,4,GA,0,1
+278,discuss,ɖ ɪ s k ə s,d ɪ s k ɐ s,ɖ ɪ s k ə s,2,0,6,IndE,1,0
+279,broadcast,b ɹ ɒ d k æ s t,b ɹ ɒ d k æ s t,b ɹ ɒ ɖ k a s ʈ,0,3,8,GA,0,1
+280,fuel,f ʉ ə l,f ʉ ə ɫ,f ʉ ə l,1,0,4,IndE,1,0
+281,horror,h ɒ ɹ ə,h ɒ ɹ ə ɹ,h ɒ ɹ ə,1,0,4,IndE,1,0
+282,mountain,m aʊ n ʈ ɪ n,m aʊ n t ə n,m aʊ n ʈ ɪ n,2,0,6,IndE,1,0
+283,goal,g o l,g oʊ ɫ,g o l,2,0,3,IndE,1,0
+284,water,ʋ ɒ ʈ ə,w ɒ t ə ɹ,ʋ ɒ ʈ ə,3,0,4,IndE,1,0
+285,counter,k aʊ n ʈ ə ɾ,k aʊ n t ə ɹ,k aʊ n ʈ ə ɾ,2,0,6,IndE,1,0
+286,strive,s ʈ ɹ aɪ ʋ,s t ɹ aɪ v,s ʈ ɹ aɪ ʋ,2,0,5,IndE,1,0
+287,wealth,ʋ ɛ l T,w ɛ ɫ θ,ʋ ɛ l T,3,0,4,IndE,1,0
+288,idea,aɪ d i ə,aɪ d i ə,aɪ ɖ ɪ ə,0,2,4,GA,0,1
+289,black,b l æ k,b l æ k,b l a k,0,1,4,GA,0,1
+290,version,ʋ ɜ ʒ ə n,v ɜ ɹ ʒ ə n,ʋ ɜ ʒ ə n,2,0,5,IndE,1,0
+291,choice,tʃ ɔɪ s,tʃ ɔɪ s,tʃ ɔɪ s,0,0,3,tie,1,1
+292,array,ə ɹ e,ə ɹ eɪ,ə ɹ e,1,0,3,IndE,1,0
+293,life,l aɪ f,l aɪ f,l aɪ f,0,0,3,tie,1,1
+294,word,ʋ ɜ ɖ,w ɜ ɹ d,ʋ ɜ ɖ,3,0,3,IndE,1,0
+295,colonel,k ɜ n ə l,k ɜ ɹ n ə ɫ,k ɜ n ə l,2,0,5,IndE,1,0
+296,skirt,s k ɜ ʈ,s k ɜ ɹ t,s k ɜ ʈ,2,0,4,IndE,1,0
+297,photography,f ə t ɑ g ɹ ə f i,f ə t ɑ g ɹ ə f i,f ə ʈ ɒ g ɹ ə f i,0,2,9,GA,0,1
+298,privacy,p ɹ ɪ ʋ ə s i,p ɹ aɪ v ə s i,p ɹ ɪ ʋ ə s i,2,0,7,IndE,1,0
+299,crystal,k ɹ ɪ s ʈ ə l,k ɹ ɪ s t ə ɫ,k ɹ ɪ s ʈ ə l,2,0,7,IndE,1,0
+300,electricity,ɛ l ɪ k ʈ ɹ ɪ s ɪ ʈ i,ə l ɛ k t ɹ ɪ s ɪ t i,ɛ l ɪ k ʈ ɹ ɪ s ɪ ʈ i,4,0,11,IndE,1,0

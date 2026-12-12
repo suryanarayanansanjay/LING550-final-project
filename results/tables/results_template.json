@@ -1,0 +1,14 @@
+{
+ "n": 300,
+ "closer": {
+  "IndE": 172,
+  "GA": 74,
+  "tie": 54
+ },
+ "exact_IndE": 219,
+ "exact_GA": 116,
+ "per_phone_GA": 0.2401685393258427,
+ "per_phone_IndE": 0.09550561797752809,
+ "wilcoxon_stat": 8238.5,
+ "wilcoxon_p": 2.3685652008863044e-10
+}

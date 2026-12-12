@@ -1,0 +1,8 @@
+# Conda environment for stage 4 (forced alignment) only.
+#   conda env create -f environment-mfa.yml && conda activate mfa
+name: mfa
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - montreal-forced-aligner=3.4.3

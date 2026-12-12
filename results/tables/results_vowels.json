@@ -1,0 +1,44 @@
+{
+ "GA_n_speakers": 45,
+ "lobanov_me": {
+  "F1_mean": 477.6,
+  "F1_sd": 110.7,
+  "F2_mean": 1420.8,
+  "F2_sd": 375.5
+ },
+ "duration_ratios": [
+  {
+   "pair": "FLEECE/KIT",
+   "me": 1.68,
+   "GA": 1.26,
+   "me_a": 119,
+   "me_b": 71,
+   "GA_a": 244,
+   "GA_b": 193
+  },
+  {
+   "pair": "GOOSE/FOOT",
+   "me": null,
+   "GA": 1.23,
+   "me_a": 111,
+   "me_b": 104,
+   "GA_a": 237,
+   "GA_b": 193
+  }
+ ],
+ "traj_test": {
+  "mono_mean": 214,
+  "diph_mean": 539,
+  "t": -7.63,
+  "p": 1.879213302207285e-11,
+  "df_n": [
+   37,
+   59
+  ]
+ },
+ "traj_vs_FLEECE_GOOSE": {
+  "FG_mean": 307,
+  "t": -1.84,
+  "p": 0.070865210026481
+ }
+}

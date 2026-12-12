@@ -1,0 +1,66 @@
+list_no,word,GA_phones,context,start,end,depth_dB,dip_ms,F3,type,t_trough
+2,verify,v ɛ ɹ ɪ f aj,intervocalic onset /r/,22.844,22.906,8.7,20,2367,tap,22.866
+5,marry,m ɛ ɹ i,intervocalic onset /r/,31.52,31.613,8.3,18,2169,tap,31.544
+11,breathing,b ɹ iː ð ɪ ŋ,cluster onset /r/ (after C),46.822,46.905,-1.4,38,2259,weak/vocalic,46.818
+14,prescription,p ɹ ɪ s c ɹ ɪ p ʃ ə n,cluster onset /r/ (after C),54.136,54.188,-1.3,38,2385,weak/vocalic,54.132
+14,prescription,p ɹ ɪ s c ɹ ɪ p ʃ ə n,cluster onset /r/ (after C),54.376,54.428,-1.5,38,2060,weak/vocalic,54.372
+24,agriculture,æ ɟ ɹ ɪ kʰ ɐ ɫ tʃ ɚ,cluster onset /r/ (after C),79.092,79.143,-0.8,38,2253,weak/vocalic,79.088
+27,borrow,b ɑ ɹ ow,intervocalic onset /r/,86.768,86.907,0.7,28,1619,approximant,86.844
+28,prayer,p ɹ ej ɹ,cluster onset /r/ (after C),89.214,89.35,-0.5,38,1922,approximant,89.21
+32,prosecutor,p ɹ ɑ s ə cʰ ʉː t ɚ,cluster onset /r/ (after C),98.764,98.819,-1.9,38,1859,approximant,98.76
+33,orange,ɒ ɹ ɪ n dʒ,intervocalic onset /r/,101.408,101.522,0.3,20,1796,approximant,101.498
+37,portray,pʰ ɒ ɹ t ɹ ej,cluster onset /r/ (after C),110.878,110.951,-0.2,38,1928,approximant,110.874
+41,forest,f ɒ ɹ ɪ s t,intervocalic onset /r/,119.68,119.774,3.2,18,1698,approximant,119.718
+44,inquiry,ɪ ŋ kʷ aj ɹ i,intervocalic onset /r/,126.99,127.059,4.5,14,2436,weak/vocalic,126.992
+62,route,ɹ aw t,intervocalic onset /r/,170.422,170.58,7.7,28,2109,tap,170.474
+63,expression,ɪ k s p ɹ ɛ ʃ ə n,cluster onset /r/ (after C),172.846,172.897,-1.8,38,2154,weak/vocalic,172.842
+67,radio,ɹ ej dʲ i ow,intervocalic onset /r/,181.342,181.492,5.8,30,2196,tap,181.392
+69,arrow,ɛ ɹ ow,intervocalic onset /r/,186.054,186.159,1.7,20,1895,approximant,186.08
+72,root,ɹ ʉː t,intervocalic onset /r/,192.59,192.764,4.1,40,1949,weak/vocalic,192.652
+75,integrity,ɪ n tʰ ɛ ɟ ɹ ɪ tʲ i,cluster onset /r/ (after C),199.526,199.588,4.3,16,2172,weak/vocalic,199.556
+77,contrast,kʰ ɑ n t ɹ æ s t,cluster onset /r/ (after C),203.864,203.928,-0.8,38,1836,approximant,203.86
+88,production,p ɹ ə d ɐ c ʃ ə n,cluster onset /r/ (after C),227.968,228.033,-0.5,38,1786,approximant,227.964
+89,response,ɹ ɪ s p ɑ n s,intervocalic onset /r/,230.108,230.203,11.3,20,2203,tap,230.114
+107,glory,ɡ l ɒː ɹ i,intervocalic onset /r/,269.658,269.793,8.5,22,1978,tap,269.708
+110,hurricane,h ɐ ɹ ɪ cʰ ej n,intervocalic onset /r/,275.818,275.873,8.8,18,2288,tap,275.826
+118,garage,ɡ ə ɹ ɑː dʒ,intervocalic onset /r/,291.79,291.905,2.5,40,1766,approximant,291.802
+128,trainer,t ɹ ej n ɚ,cluster onset /r/ (after C),309.926,309.989,0.2,2,2112,weak/vocalic,309.922
+131,withdraw,w ɪ ð d ɹ ɒː,cluster onset /r/ (after C),315.166,315.266,-1.3,38,2035,weak/vocalic,315.162
+135,insurance,ɪ n ʃ ʊ ɹ ə n s,intervocalic onset /r/,321.722,321.812,-0.2,38,1976,weak/vocalic,321.718
+137,operator,ɑː p ə ɹ ej t ɚ,intervocalic onset /r/,325.262,325.313,-0.3,38,1873,approximant,325.258
+138,dragon,d ɹ æ ɡ ə n,cluster onset /r/ (after C),326.968,327.054,1.4,14,2154,weak/vocalic,326.972
+141,instruct,ɪ n s t ɹ ɐ k t,cluster onset /r/ (after C),332.732,332.787,-1.5,38,2028,weak/vocalic,332.728
+145,roof,ɹ ʉː f,intervocalic onset /r/,339.502,339.656,3.8,26,1884,approximant,339.564
+152,anniversary,æ ɲ ɪ v ɝ s ə ɹ i,intervocalic onset /r/,352.606,352.672,3.8,26,2254,weak/vocalic,352.616
+160,throat,θ ɹ ow t,cluster onset /r/ (after C),365.848,365.902,5.7,20,2060,tap,365.844
+163,variation,v ɛ ɹ i ej ʃ ə n,intervocalic onset /r/,370.514,370.613,5.4,38,2144,tap,370.618
+165,bankruptcy,b æ ŋ k ɹ ɐ p s i,cluster onset /r/ (after C),374.248,374.303,-0.0,38,1962,weak/vocalic,374.244
+167,brother,b ɹ ɐ ð ɚ,cluster onset /r/ (after C),377.308,377.382,-0.8,38,1784,approximant,377.304
+176,barrel,b ɛ ɹ ə ɫ,intervocalic onset /r/,392.42,392.51,0.9,26,2127,weak/vocalic,392.428
+183,grocery,ɡ ɹ ow ʃ ə ɹ i,cluster onset /r/ (after C),404.346,404.417,-0.9,38,2009,weak/vocalic,404.342
+183,grocery,ɡ ɹ ow ʃ ə ɹ i,intervocalic onset /r/,404.626,404.758,0.7,46,2180,weak/vocalic,404.68
+194,destroy,dʲ ɪ s tʃ ɹ ɔj,cluster onset /r/ (after C),422.288,422.391,-1.2,38,2008,weak/vocalic,422.284
+197,reject,ɹ ɪ dʒ ɛ k t,intervocalic onset /r/,427.444,427.552,11.2,24,2246,tap,427.46
+200,drum,d ɹ ɐ m,cluster onset /r/ (after C),432.214,432.284,-0.8,38,1841,approximant,432.21
+205,thrive,θ ɹ aj v,cluster onset /r/ (after C),440.334,440.418,-1.6,38,1922,approximant,440.33
+206,grab,ɟ ɹ æ b,cluster onset /r/ (after C),441.86,441.962,-0.8,38,1953,weak/vocalic,441.856
+224,horizon,h ə ɹ aj z ə n,intervocalic onset /r/,472.972,473.071,4.7,24,2008,weak/vocalic,472.98
+227,derive,d ə ɹ aj v,intervocalic onset /r/,477.676,477.774,12.1,34,2188,tap,477.674
+228,photograph,f ow t ə ɟ ɹ æ f,cluster onset /r/ (after C),479.538,479.617,2.1,36,1925,approximant,479.534
+237,boundary,b aw n d ə ɹ i,intervocalic onset /r/,497.582,497.639,-0.6,38,2272,weak/vocalic,497.578
+239,worry,w ɒː ɹ i,intervocalic onset /r/,500.768,500.87,3.5,30,2140,weak/vocalic,500.836
+240,hearing,ç ɪ ɹ ɪ ŋ,intervocalic onset /r/,502.426,502.547,5.4,16,2136,tap,502.516
+244,growth,ɡ ɹ ow θ,cluster onset /r/ (after C),509.914,509.988,-1.3,38,1905,approximant,509.91
+245,strengthen,s t ɹ ɛ n θ ə n,cluster onset /r/ (after C),512.006,512.051,-1.7,38,2437,weak/vocalic,512.002
+257,lyrics,ʎ ɪ ɹ ɪ k s,intervocalic onset /r/,530.99,531.068,6.0,22,2237,tap,531.008
+260,genre,dʒ ɑ n ɹ ə,cluster onset /r/ (after C),536.364,536.448,14.0,24,1823,approximant,536.378
+272,security,s ə cʰ ʊ ɹ ɪ tʲ i,intervocalic onset /r/,555.12,555.275,5.3,16,2043,tap,555.24
+275,rose,ɹ ow z,intervocalic onset /r/,559.964,560.12,5.7,24,1939,tap,560.016
+279,broadcast,b ɹ ɒ d cʰ æ s t,cluster onset /r/ (after C),566.134,566.202,-1.6,38,1811,approximant,566.13
+281,horror,h ɒ ɹ ɚ,intervocalic onset /r/,569.28,569.329,1.3,24,1812,approximant,569.296
+286,strive,s t ɹ aj v,cluster onset /r/ (after C),576.682,576.773,-1.0,38,1814,approximant,576.678
+292,array,ə ɹ ej,intervocalic onset /r/,585.732,585.793,3.0,32,1988,weak/vocalic,585.728
+297,photography,f ə tʰ ɑ ɡ ɹ ə fʲ i,cluster onset /r/ (after C),594.034,594.096,10.0,38,2022,tap,594.03
+298,privacy,p ɹ aj v ə s i,cluster onset /r/ (after C),595.462,595.513,-1.0,38,1870,approximant,595.458
+299,crystal,c ɹ ɪ s t ə ɫ,cluster onset /r/ (after C),597.058,597.11,0.1,6,1949,weak/vocalic,597.054
+300,electricity,ə l ɛ k tʲ ɹ ɪ s ɪ tʲ i,cluster onset /r/ (after C),598.626,598.681,0.4,8,2109,weak/vocalic,598.626

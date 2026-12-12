@@ -1,0 +1,123 @@
+token_id,list_no,word,GA_phones,context,position,start,end,F3_low,r_coloured,r_coloured_2000
+1,1,butter,b ɐ t ɚ,lettER (unstressed ɚ),word-final,19.592,19.732,1889,1,1
+2,2,verify,v ɛ ɹ ɪ f aj,prevocalic r (control),prevocalic,22.844,22.906,2367,0,0
+3,3,hire,h aj ɹ,vowel + coda r,word-final,26.038,26.308,2069,0,0
+4,4,sort,s ɒ ɹ t,vowel + coda r,pre-consonantal,28.732,28.862,1949,0,1
+5,5,marry,m ɛ ɹ i,prevocalic r (control),prevocalic,31.52,31.613,2169,0,0
+11,11,breathing,b ɹ iː ð ɪ ŋ,prevocalic r (control),prevocalic,46.822,46.905,2259,0,0
+14,14,prescription,p ɹ ɪ s c ɹ ɪ p ʃ ə n,prevocalic r (control),prevocalic,54.136,54.188,2385,0,0
+14,14,prescription,p ɹ ɪ s c ɹ ɪ p ʃ ə n,prevocalic r (control),prevocalic,54.376,54.428,2060,0,0
+20,20,circuit,s ɝ c ɪ t,NURSE (stressed ɝ),pre-consonantal,68.648,68.728,2282,0,0
+24,24,agriculture,æ ɟ ɹ ɪ kʰ ɐ ɫ tʃ ɚ,prevocalic r (control),prevocalic,79.092,79.143,2253,0,0
+24,24,agriculture,æ ɟ ɹ ɪ kʰ ɐ ɫ tʃ ɚ,lettER (unstressed ɚ),word-final,79.492,79.602,2035,0,0
+27,27,borrow,b ɑ ɹ ow,prevocalic r (control),prevocalic,86.768,86.907,1619,1,1
+28,28,prayer,p ɹ ej ɹ,prevocalic r (control),prevocalic,89.214,89.35,1922,1,1
+28,28,prayer,p ɹ ej ɹ,vowel + coda r,word-final,89.284,89.544,2190,0,0
+29,29,wonder,w ɐ n d ɚ,lettER (unstressed ɚ),word-final,91.664,91.834,1910,1,1
+30,30,acquire,ə kʷ aj ɹ,vowel + coda r,word-final,93.738,94.028,2063,0,0
+31,31,diversity,d aj v ɝ s ɪ tʲ i,NURSE (stressed ɝ),pre-consonantal,96.418,96.528,2369,0,0
+32,32,prosecutor,p ɹ ɑ s ə cʰ ʉː t ɚ,prevocalic r (control),prevocalic,98.764,98.819,1859,1,1
+32,32,prosecutor,p ɹ ɑ s ə cʰ ʉː t ɚ,lettER (unstressed ɚ),word-final,99.194,99.334,2203,0,0
+33,33,orange,ɒ ɹ ɪ n dʒ,prevocalic r (control),prevocalic,101.408,101.522,1796,1,1
+37,37,portray,pʰ ɒ ɹ t ɹ ej,vowel + coda r,pre-consonantal,110.678,110.768,2145,0,0
+37,37,portray,pʰ ɒ ɹ t ɹ ej,prevocalic r (control),prevocalic,110.878,110.951,1928,1,1
+41,41,forest,f ɒ ɹ ɪ s t,prevocalic r (control),prevocalic,119.68,119.774,1698,1,1
+44,44,inquiry,ɪ ŋ kʷ aj ɹ i,prevocalic r (control),prevocalic,126.99,127.059,2436,0,0
+49,48,fighter,f aj t ɚ,lettER (unstressed ɚ),word-final,139.162,139.212,2338,0,0
+50,49,clear,c ʎ ɪ ɹ,vowel + coda r,word-final,141.302,141.602,1934,1,1
+55,54,bear,b ɛ ɹ,vowel + coda r,word-final,152.486,152.696,2347,0,0
+58,57,sphere,s fʲ ɪ ɹ,vowel + coda r,word-final,159.566,159.796,1946,0,1
+59,58,flower,f l aw ɚ,lettER (unstressed ɚ),word-final,161.868,162.068,1647,1,1
+61,60,enter,ɛ n t ɚ,lettER (unstressed ɚ),word-final,166.382,166.452,2352,0,0
+63,62,route,ɹ aw t,prevocalic r (control),prevocalic,170.422,170.58,2109,0,0
+64,63,expression,ɪ k s p ɹ ɛ ʃ ə n,prevocalic r (control),prevocalic,172.846,172.897,2154,0,0
+68,67,radio,ɹ ej dʲ i ow,prevocalic r (control),prevocalic,181.342,181.492,2196,0,0
+70,69,arrow,ɛ ɹ ow,prevocalic r (control),prevocalic,186.054,186.159,1895,1,1
+73,72,root,ɹ ʉː t,prevocalic r (control),prevocalic,192.59,192.764,1949,0,1
+76,75,integrity,ɪ n tʰ ɛ ɟ ɹ ɪ tʲ i,prevocalic r (control),prevocalic,199.526,199.588,2172,0,0
+78,77,contrast,kʰ ɑ n t ɹ æ s t,prevocalic r (control),prevocalic,203.864,203.928,1836,1,1
+84,83,virtue,v ɝ tʃ ʉ,NURSE (stressed ɝ),pre-consonantal,217.362,217.442,2203,0,0
+86,85,cure,cʰ ʊ ɹ,vowel + coda r,word-final,221.766,222.076,1809,1,1
+89,88,production,p ɹ ə d ɐ c ʃ ə n,prevocalic r (control),prevocalic,227.968,228.033,1786,1,1
+90,89,response,ɹ ɪ s p ɑ n s,prevocalic r (control),prevocalic,230.108,230.203,2203,0,0
+97,96,interval,ɪ n t ɚ v ə ɫ,lettER (unstressed ɚ),pre-consonantal,246.278,246.378,2168,0,0
+105,104,dark,d ɑ ɹ k,vowel + coda r,pre-consonantal,263.878,264.048,2114,0,0
+108,107,glory,ɡ l ɒː ɹ i,prevocalic r (control),prevocalic,269.658,269.793,1978,0,1
+111,110,hurricane,h ɐ ɹ ɪ cʰ ej n,prevocalic r (control),prevocalic,275.818,275.873,2288,0,0
+118,117,clerk,k l ɝ k,NURSE (stressed ɝ),pre-consonantal,290.024,290.094,2239,0,0
+119,118,garage,ɡ ə ɹ ɑː dʒ,prevocalic r (control),prevocalic,291.79,291.905,1766,1,1
+120,119,lawyer,l ɔj ɹ,vowel + coda r,word-final,293.63,293.97,2097,0,0
+123,122,occur,ə kʰ ɝ,NURSE (stressed ɝ),word-final,299.396,299.596,1823,1,1
+129,128,trainer,t ɹ ej n ɚ,prevocalic r (control),prevocalic,309.926,309.989,2112,0,0
+129,128,trainer,t ɹ ej n ɚ,lettER (unstressed ɚ),word-final,310.126,310.266,2123,0,0
+132,131,withdraw,w ɪ ð d ɹ ɒː,prevocalic r (control),prevocalic,315.166,315.266,2035,0,0
+134,133,herb,h ɝ b,NURSE (stressed ɝ),pre-consonantal,318.406,318.536,2356,0,0
+135,134,card,kʰ ɑ ɹ d,vowel + coda r,pre-consonantal,319.922,320.092,2093,0,0
+136,135,insurance,ɪ n ʃ ʊ ɹ ə n s,prevocalic r (control),prevocalic,321.722,321.812,1976,0,1
+138,137,operator,ɑː p ə ɹ ej t ɚ,prevocalic r (control),prevocalic,325.262,325.313,1873,1,1
+138,137,operator,ɑː p ə ɹ ej t ɚ,lettER (unstressed ɚ),word-final,325.442,325.602,2114,0,0
+139,138,dragon,d ɹ æ ɡ ə n,prevocalic r (control),prevocalic,326.968,327.054,2154,0,0
+140,139,anchor,æ ŋ k ɚ,lettER (unstressed ɚ),word-final,328.978,329.128,1937,0,1
+142,141,instruct,ɪ n s t ɹ ɐ k t,prevocalic r (control),prevocalic,332.732,332.787,2028,0,0
+145,144,stir,s t ɝ,NURSE (stressed ɝ),word-final,337.998,338.028,2158,0,0
+146,145,roof,ɹ ʉː f,prevocalic r (control),prevocalic,339.502,339.656,1884,1,1
+153,152,anniversary,æ ɲ ɪ v ɝ s ə ɹ i,NURSE (stressed ɝ),pre-consonantal,352.336,352.436,2201,0,0
+153,152,anniversary,æ ɲ ɪ v ɝ s ə ɹ i,prevocalic r (control),prevocalic,352.606,352.672,2254,0,0
+161,160,throat,θ ɹ ow t,prevocalic r (control),prevocalic,365.848,365.902,2060,0,0
+164,163,variation,v ɛ ɹ i ej ʃ ə n,prevocalic r (control),prevocalic,370.514,370.613,2144,0,0
+166,165,bankruptcy,b æ ŋ k ɹ ɐ p s i,prevocalic r (control),prevocalic,374.248,374.303,1962,0,1
+168,167,brother,b ɹ ɐ ð ɚ,prevocalic r (control),prevocalic,377.308,377.382,1784,1,1
+168,167,brother,b ɹ ɐ ð ɚ,lettER (unstressed ɚ),word-final,377.488,377.658,2232,0,0
+169,168,advertisement,æ d v ɚ tʰ aj z m ɛ n t,lettER (unstressed ɚ),pre-consonantal,379.036,379.096,1982,0,1
+174,173,emerge,i m ɝ dʒ,NURSE (stressed ɝ),pre-consonantal,387.214,387.334,2264,0,0
+177,176,barrel,b ɛ ɹ ə ɫ,prevocalic r (control),prevocalic,392.42,392.51,2127,0,0
+182,181,disappear,dʲ ɪ s ə pʲ ɪ ɹ,vowel + coda r,word-final,401.502,401.672,2064,0,0
+184,183,grocery,ɡ ɹ ow ʃ ə ɹ i,prevocalic r (control),prevocalic,404.346,404.417,2009,0,0
+184,183,grocery,ɡ ɹ ow ʃ ə ɹ i,prevocalic r (control),prevocalic,404.626,404.758,2180,0,0
+185,184,observe,ə b z ɝ v,NURSE (stressed ɝ),pre-consonantal,406.156,406.286,2289,0,0
+188,187,universe,j ʉ ɲ ɪ v ɝ s,NURSE (stressed ɝ),pre-consonantal,411.036,411.156,2068,0,0
+195,194,destroy,dʲ ɪ s tʃ ɹ ɔj,prevocalic r (control),prevocalic,422.288,422.391,2008,0,0
+198,197,reject,ɹ ɪ dʒ ɛ k t,prevocalic r (control),prevocalic,427.444,427.552,2246,0,0
+201,200,drum,d ɹ ɐ m,prevocalic r (control),prevocalic,432.214,432.284,1841,1,1
+205,204,ignore,ɪ ɡ n ɒ ɹ,vowel + coda r,word-final,438.952,439.132,1842,1,1
+206,205,thrive,θ ɹ aj v,prevocalic r (control),prevocalic,440.334,440.418,1922,1,1
+207,206,grab,ɟ ɹ æ b,prevocalic r (control),prevocalic,441.86,441.962,1953,0,1
+214,213,porch,pʰ ɒ ɹ tʃ,vowel + coda r,pre-consonantal,453.174,453.294,2097,0,0
+221,220,board,b ɒ ɹ d,vowel + coda r,pre-consonantal,465.958,466.118,2183,0,0
+224,223,sugar,ʃ ʊ ɡ ɚ,lettER (unstressed ɚ),word-final,471.226,471.416,2190,0,0
+225,224,horizon,h ə ɹ aj z ə n,prevocalic r (control),prevocalic,472.972,473.071,2008,0,0
+226,225,hour,aw ɹ,vowel + coda r,word-final,474.442,474.882,2086,0,0
+228,227,derive,d ə ɹ aj v,prevocalic r (control),prevocalic,477.676,477.774,2188,0,0
+229,228,photograph,f ow t ə ɟ ɹ æ f,prevocalic r (control),prevocalic,479.538,479.617,1925,1,1
+235,233,earthquake,ɝ θ kʷ ej k,NURSE (stressed ɝ),pre-consonantal,490.06,490.17,2331,0,0
+239,237,boundary,b aw n d ə ɹ i,prevocalic r (control),prevocalic,497.582,497.639,2272,0,0
+241,239,worry,w ɒː ɹ i,prevocalic r (control),prevocalic,500.768,500.87,2140,0,0
+242,240,hearing,ç ɪ ɹ ɪ ŋ,prevocalic r (control),prevocalic,502.426,502.547,2136,0,0
+245,243,world,w ɝ ɫ d,NURSE (stressed ɝ),pre-consonantal,508.2,508.26,2318,0,0
+246,244,growth,ɡ ɹ ow θ,prevocalic r (control),prevocalic,509.914,509.988,1905,1,1
+247,245,strengthen,s t ɹ ɛ n θ ə n,prevocalic r (control),prevocalic,512.006,512.051,2437,0,0
+251,249,answer,æ n s ɝ,NURSE (stressed ɝ),word-final,518.562,518.752,2183,0,0
+252,250,cord,kʰ ɒ ɹ d,vowel + coda r,pre-consonantal,520.088,520.238,2089,0,0
+254,252,courtesy,kʰ ɝ t ə s i,NURSE (stressed ɝ),pre-consonantal,523.244,523.314,2002,0,0
+259,257,lyrics,ʎ ɪ ɹ ɪ k s,prevocalic r (control),prevocalic,530.99,531.068,2237,0,0
+262,260,genre,dʒ ɑ n ɹ ə,prevocalic r (control),prevocalic,536.364,536.448,1823,1,1
+266,264,square,s cʷ ɛ ɹ,vowel + coda r,word-final,542.302,542.562,2057,0,0
+269,267,powder,pʰ aw d ɚ,lettER (unstressed ɚ),word-final,547.102,547.152,2051,0,0
+274,272,security,s ə cʰ ʊ ɹ ɪ tʲ i,prevocalic r (control),prevocalic,555.12,555.275,2043,0,0
+275,273,curtain,kʰ ɝ t ə n,NURSE (stressed ɝ),pre-consonantal,556.962,557.052,2015,0,0
+277,275,rose,ɹ ow z,prevocalic r (control),prevocalic,559.964,560.12,1939,0,1
+281,279,broadcast,b ɹ ɒ d cʰ æ s t,prevocalic r (control),prevocalic,566.134,566.202,1811,1,1
+283,281,horror,h ɒ ɹ ɚ,prevocalic r (control),prevocalic,569.28,569.329,1812,1,1
+283,281,horror,h ɒ ɹ ɚ,lettER (unstressed ɚ),word-final,569.32,569.35,1765,1,1
+286,284,water,w ɒː t ɚ,lettER (unstressed ɚ),word-final,573.728,573.888,1886,1,1
+287,285,counter,kʰ aw n t ɚ,lettER (unstressed ɚ),word-final,575.234,575.284,2215,0,0
+288,286,strive,s t ɹ aj v,prevocalic r (control),prevocalic,576.682,576.773,1814,1,1
+292,290,version,v ɝ ʒ ə n,NURSE (stressed ɝ),pre-consonantal,582.542,582.672,2189,0,0
+294,292,array,ə ɹ ej,prevocalic r (control),prevocalic,585.732,585.793,1988,0,1
+296,294,word,w ɝ d,NURSE (stressed ɝ),pre-consonantal,588.98,589.09,1978,0,1
+297,295,colonel,kʰ ɝ n ə ɫ,NURSE (stressed ɝ),pre-consonantal,590.714,590.944,2223,0,0
+298,296,skirt,s k ɝ t,NURSE (stressed ɝ),pre-consonantal,592.448,592.568,2054,0,0
+299,297,photography,f ə tʰ ɑ ɡ ɹ ə fʲ i,prevocalic r (control),prevocalic,594.034,594.096,2022,0,0
+300,298,privacy,p ɹ aj v ə s i,prevocalic r (control),prevocalic,595.462,595.513,1870,1,1
+301,299,crystal,c ɹ ɪ s t ə ɫ,prevocalic r (control),prevocalic,597.058,597.11,1949,0,1
+302,300,electricity,ə l ɛ k tʲ ɹ ɪ s ɪ tʲ i,prevocalic r (control),prevocalic,598.626,598.681,2109,0,0
