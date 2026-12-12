@@ -111,7 +111,7 @@ All settings are in `config.py`.
 
 ## Citation
 
-> Suryanarayanan, S. (2026). *Monophthongs, mergers, and missing /r/: An Acoustic Comparison of Tamil-influenced Indian English with General American English* [Final project, LING 450/550, University of Washington].
+> Suryanarayanan, S. (2026). *Monophthongs, mergers, and missing /r/: An Acoustic Comparison of Tamil-influenced Indian English with General American English* [LING 550, Final Project, University of Washington].
 
 ## Licence
 
