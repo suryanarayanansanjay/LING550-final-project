@@ -1,4 +1,4 @@
-# LING 550 (Introduction to Linguistic Phonetics) - Final Project
+# LING 550: Introduction to Linguistic Phonetics (Final Project)
 
 **Monophthongs, Mergers, and Missing /r/: An Acoustic Comparison of Tamil-influenced Indian English with General American English**
 
